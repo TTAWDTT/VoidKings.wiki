@@ -50,9 +50,9 @@ void MainMenuScene::switchToLayer(Node* targetLayer)
 ```
 
 每个按钮通过：
-`
+```cpp
 (visibleSize.width / 2, startY - buttonSpacing * n)
-`
+```
 实现垂直排列。
 
 创建按钮文字（Label）
