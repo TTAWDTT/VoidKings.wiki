@@ -7,11 +7,11 @@ Classes/Scenes/
 ├── BaseScene.h / .cpp         ← 游戏主逻辑/战斗场景 （待实现）
 └── BattleScene.h / .cpp       
 所有场景继承自cocos2d::Scene，并遵循 Cocos2d-x 标准模式：
-`
+```cpp
 static Scene* createScene();
 virtual bool init() override;
 CREATE_FUNC(SceneName);
-`
+```
 
 # MainMenuScene（主菜单场景）
 ## MainMenuScene 是游戏的启动场景，负责：
