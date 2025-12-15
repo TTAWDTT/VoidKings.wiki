@@ -6,6 +6,11 @@
 ### 2.工程要求
 - a.必须追求高度模块化，方便进行组件管控。例如，对于`building_shop`这一模块。我们在其中添加`shop_background`、`Exit_button`、`items`三个模块,随后又在`items`模块下添加`buiding_name`、`price`、`description`、`view`等子模块（或称为组件）
 - b.之后组件的位置采用其**相对于父节点的相对位置**，这也意味着，每次我们建立一个模块，都需要统计其`Start_X`、`Start_Y`等基本量
-- c.
+- c.创建的模块不一定要有实体，可以单独创建将子组件集合到一起的模块
+
+## 二、图片与调控
+- 在`BaseScene`中我使用左上角作为锚点
+- 一般采用`Sprite::Create->setScale->setPosition`的流程
+- 对于字符，我们有单独的`ScienceGothic`字体，建议统一使用改字体（不强制要求）
 
 `
